@@ -3,10 +3,7 @@
 
 
 ## Getting started
-
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
-
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+ce script setup.sh installe et configure intégralement votre environnement de développement sur une VM Debian propre, sans aucune intervention manuelle.
 
 ## Add your files
 
@@ -14,7 +11,7 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 * [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
 
 ```
-cd existing_repo
+cd setup.sh
 git remote add origin https://rendu-git.etna-alternance.net/module-10279/activity-55056/group-1072546.git
 git branch -M main
 git push -uf origin main
