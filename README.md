@@ -24,8 +24,6 @@ sudo apt install -y git
 
 git config --global user.name
 git config --global user.email
-git config --global core.editor
-git branch
 
 - pour vérifier le zsh : echo $SHELL
 - pour vérifier les alias : alias
