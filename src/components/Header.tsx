@@ -5,7 +5,7 @@ export const Header = () => {
     <header
       style={{
         padding: '1rem',
-        background: '#222',
+        background: '#19a580',
         color: 'white',
         display: 'flex',
         justifyContent: 'space-between',
